@@ -1,9 +1,9 @@
 <div align="center">
   <h1>Hi, I'm <a href="https://www.github.com/resasa1">Resasa.</a></h1>
+   <img src="https://i.ibb.co.com/2bzb5z4/lelouch-meme.jpg" alt="so warm" width="550" height="auto"/>
 </div>
 
 <div align="center">
-  <!-- <img src="./assets/hakuji.gif" alt="so warm" width="450" height="auto"/> -->
   <p>🌟 Welcome to my github ^_^ 🌟</p>
 </div>
 <div align="center">
