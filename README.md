@@ -7,7 +7,7 @@
   <p>🌟 Welcome to my github ^_^ 🌟</p>
 </div> -->
 <div align="center">
-  <img src="./assets/typing.svg" alt="&quot;Welcome to my github ^_^&quot;" width="550" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=374151&background=EEF0F2&center=true&vCenter=true&width=550&height=70&repeat=false&lines=%22Welcome+to+my+github+%5E_%5E%22" alt="typing quote" width="550" />
 </div>
 
 <div align="center">
