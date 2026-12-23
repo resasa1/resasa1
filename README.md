@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=374151&background=EEF0F2&center=true&vCenter=true&width=750&height=70&lines=%22+maybe+it%27s+because+i+want+people+to+remember+me+%22" alt="typing quote" width="750" />
 <img src="https://i.pinimg.com/1200x/e7/9b/c0/e79bc0aa854b7c3f5113ca551a4a1ccf.jpg" alt="so warm" width="750"/>
 </div>
 <!-- <div align="center">
@@ -7,9 +8,7 @@
 <div align="center">
   <h1>Hi, i'm <a href="https://github.com/resasa1">Resasa</a></h1>
 </div>
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=374151&background=EEF0F2&center=true&vCenter=true&width=750&height=70&lines=%22+maybe+it%27s+because+i+want+people+to+remember+me+%22" alt="typing quote" width="750" />
-</div>
+
 
 <div align="center">
  <table border="0">
